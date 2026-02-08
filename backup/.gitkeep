@@ -1,0 +1,8 @@
+# Backup copies of important files
+
+Create backups at key milestones:
+- Before major changes
+- After successful phases
+- Before deployment
+
+Suggested naming: YYYY-MM-DD-description.zip

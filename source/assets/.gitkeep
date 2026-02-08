@@ -1,0 +1,9 @@
+# This directory contains original assets downloaded from archive.org
+# Organize by type: images/, css/, js/, fonts/, etc.
+
+Subdirectories to create:
+- images/
+- css/
+- js/
+- fonts/
+- documents/ (PDFs, etc.)

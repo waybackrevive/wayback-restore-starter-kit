@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Downloaded content (don't commit large files)
+source/html/*.html
+source/assets/**/*
+backup/**/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keep directory structure but ignore content
+!source/html/.gitkeep
+!source/assets/.gitkeep
+!backup/.gitkeep

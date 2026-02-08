@@ -1,0 +1,7 @@
+# Metadata about the recovery process
+
+Suggested files to create here:
+- download_log.csv - What was downloaded and when
+- missing_files.txt - Files that couldn't be recovered
+- url_mapping.csv - Old URL to new URL mappings
+- snapshots_used.txt - Which archive snapshots were used

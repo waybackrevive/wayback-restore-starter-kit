@@ -1,0 +1,12 @@
+# Restored website files ready for deployment
+
+This directory will contain your cleaned, production-ready website after running the cleaning scripts.
+
+Structure:
+- index.html (homepage)
+- pages/ (all other pages)
+- assets/ (organized assets)
+  - css/
+  - js/
+  - images/
+  - fonts/
