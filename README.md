@@ -56,7 +56,7 @@ wayback-restore-starter-kit/
 
 ### 1. Clone This Template
 ```bash
-git clone https://github.com/your-username/wayback-restore-starter-kit.git
+git clone https://github.com/waybackrevive/wayback-restore-starter-kit.git
 cd wayback-restore-starter-kit
 ```
 
@@ -243,10 +243,10 @@ While this kit helps organize your work, professional restoration involves:
 - Custom functionality
 - Integration work
 
-### 👉 [Get Professional Recovery → waybackrevive.com/contact](https://waybackrevive.com/contact)
+### 👉 [Get Professional Recovery → waybackrevive.com/contact-us](https://waybackrevive.com/contact-us)
 
 **Special offer for GitHub users:**
-- 📧 Email: hello@waybackrevive.com
+- 📧 Email: support@waybackrevive.com
 - 💬 Mention "GitHub Starter Kit" for 10% off
 - 🎁 Free consultation & quote
 
@@ -292,8 +292,8 @@ If this template helped you:
 
 ## 🔗 Related Tools
 
-- [Wayback Site Analyzer](https://github.com/your-username/wayback-site-analyzer) - Check archive coverage
-- [Wayback URL Extractor](https://github.com/your-username/wayback-url-extractor) - Extract all URLs
+- [Wayback Site Analyzer](https://github.com/waybackrevive/wayback-site-analyzer) - Check archive coverage
+- [Wayback URL Extractor](https://github.com/waybackrevive/wayback-url-extractor) - Extract all URLs
 - [Professional Recovery](https://waybackrevive.com) - Full service restoration
 
 ## 💡 Success Stories
@@ -322,5 +322,5 @@ If this template helped you:
 
 <p align="center">
   <sub>Professional Website Recovery Services</sub><br>
-  <sub>📧 hello@waybackrevive.com | 💬 Live chat on website</sub>
+  <sub>📧 support@waybackrevive.com | 💬 Live chat on website</sub>
 </p>
