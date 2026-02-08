@@ -225,19 +225,19 @@ While this kit helps organize your work, professional restoration involves:
 
 ### Our Professional Services
 
-🎯 **Complete Recovery** ($2,000 - $10,000)
+🎯 **Complete Recovery** 
 - Full website restoration
 - All content & assets
 - Database reconstruction
 - Working functionality
 
-🎯 **SEO Migration** ($1,500 - $5,000)
+🎯 **SEO Migration**
 - Proper 301 redirects
 - Metadata preservation
 - Search engine resubmission
 - Ranking protection
 
-🎯 **Custom Development** (Custom pricing)
+🎯 **Custom Development** 
 - E-commerce restoration
 - Membership sites
 - Custom functionality
